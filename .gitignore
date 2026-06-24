@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Local backups (never commit real editor storage copies)
+backups/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
